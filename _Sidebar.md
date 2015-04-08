@@ -1,3 +1,3 @@
-[**Home**] (https://github.com/bradgarropy/pathfinding/wiki)
+* [**Home**] (https://github.com/bradgarropy/pathfinding/wiki)
 
-[**Versions**] (https://github.com/bradgarropy/pathfinding/wiki/Versions)
+* [**Versions**] (https://github.com/bradgarropy/pathfinding/wiki/Versions)
